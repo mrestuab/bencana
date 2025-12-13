@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Peta Bencana Terkini</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="main-header">
+        <div class="container">
+            <h1><i class="fas fa-exclamation-triangle"></i> Peta Bencana & Informasi Terkini</h1>
+            <p>Informasi gempa bumi dari BMKG dan berita terkini</p>
+        </div>
+    </header>
+
+    <div class="main-content">
+        <div class="map-section">
+            <div id="map"></div>
+            <div class="legend">
+                <p><span class="legend-icon gempa"></span> Gempa Bumi</p>
+                <p><span class="legend-icon non-gempa"></span> Bencana Lain</p>
+            </div>
+        </div>
+
+        <div class="sidebar">
+            <div class="info-card global-stats">
+                <h2>Ringkasan Dampak</h2>
+                <div class="stats-grid">
+                    <div>
+                        <h3><i class="fas fa-user-injured"></i> Korban Luka</h3>
+                        <p id="korban-luka" class="stat-value">0</p>
+                    </div>
+                    <div>
+                        <h3><i class="fas fa-house-damage"></i> Rumah Rusak</h3>
+                        <p id="rumah-rusak" class="stat-value">0</p>
+                    </div>
+                    <div>
+                        <h3><i class="fas fa-skull-crossbones"></i> Korban Jiwa</h3>
+                        <p id="korban-jiwa" class="stat-value">0</p>
+                    </div>
+                </div>
+                <div class="donasi-section">
+                    <a id="donasi-button" href="#" target="_blank" class="btn btn-primary">
+                        <i class="fas fa-hand-holding-heart"></i> Bantu Sekarang!
+                    </a>
+                </div>
+            </div>
+
+            <div class="info-card youtube-carousel-container">
+                <h2><i class="fab fa-youtube"></i> Berita Terkini (YouTube)</h2>
+                <div class="carousel-wrapper">
+                    <div class="carousel-slides" id="youtube-carousel">
+                    </div>
+                    <button class="carousel-button prev" id="carousel-prev"><i class="fas fa-chevron-left"></i></button>
+                    <button class="carousel-button next" id="carousel-next"><i
+                            class="fas fa-chevron-right"></i></button>
+                </div>
+            </div>
+
+            <div class="info-card disaster-list">
+                <h2><i class="fas fa-list-alt"></i> Daftar Bencana</h2>
+                <ul id="disaster-list">
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <footer class="main-footer">
+        <div class="container">
+            <p>&copy; 2023 Peta Bencana. Data Gempa dari BMKG. Data Dampak (placeholder).</p>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+    <script src="script.js"></script>
+
+</body>
+
+</html>
